@@ -11,8 +11,17 @@ import {
   TuningConfigurationsResponse,
 } from '../types/aurora';
 
+export const RENDER_BACKEND_URL = (
+  (import.meta as any).env?.VITE_API_URL ||
+  'https://automated-model-evaluation-framework.onrender.com'
+).replace(/\/+$/, '');
+
+const API_BASE_URL = (import.meta as any).env?.DEV
+  ? '/api'
+  : `${RENDER_BACKEND_URL}/api`;
+
 const apiClient = axios.create({
-  baseURL: '/api',
+  baseURL: API_BASE_URL,
   timeout: 600000, // 10 minutes for intensive tuning on large multi-class datasets
 });
 
@@ -109,6 +118,9 @@ export const auroraApi = {
       model_name,
       model_path,
     });
+    if (data?.shap_image_url && data.shap_image_url.startsWith('/') && !(import.meta as any).env?.DEV) {
+      data.shap_image_url = `${RENDER_BACKEND_URL}${data.shap_image_url}`;
+    }
     return data;
   },
 };
