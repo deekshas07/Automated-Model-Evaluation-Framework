@@ -4,8 +4,9 @@ AURORA V2 - Adaptive Learning Demo
 Creates sample corrections to demonstrate the adaptive learning system
 """
 
+import os
 import sys
-sys.path.insert(0, '/home/shobiths/Desktop/AURORA-V2')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from src.core.preprocessor import IntelligentPreprocessor
 import pandas as pd

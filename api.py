@@ -1012,9 +1012,27 @@ app = FastAPI(
     version="1.0.0",
 )
 
+FRONTEND_ORIGINS = [
+    "https://automated-model-evaluation-framework.vercel.app",
+    "http://localhost:5173",
+    "http://localhost:4173",
+    "http://localhost:3000",
+    "http://localhost:8000",
+    "http://127.0.0.1:5173",
+    "http://127.0.0.1:4173",
+    "http://127.0.0.1:3000",
+    "http://127.0.0.1:8000",
+]
+extra_cors_origins = [
+    origin.strip()
+    for origin in os.environ.get("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=FRONTEND_ORIGINS + extra_cors_origins + ["*"],
+    allow_origin_regex=r"https://.*\.vercel\.app|http://(localhost|127\.0\.0\.1)(:\d+)?",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -1046,6 +1064,19 @@ class ModelEvaluationRequest(BaseModel):
     model_path: Optional[str] = None
 
 
+@app.get("/")
+def root_status():
+    """Root endpoint for Render service health verification."""
+    return {
+        "status": "ok",
+        "service": "VisioAI // AURORA — Automated Model Evaluation Framework API",
+        "version": "2.0.0",
+        "docs_url": "/docs",
+        "health_url": "/api/health",
+    }
+
+
+@app.get("/health")
 @app.get("/api/health")
 def health_check():
     """Return backend health status and registered model capabilities."""
@@ -1493,5 +1524,6 @@ def download_preprocessing_report():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("api:app", host="127.0.0.1", port=8000, reload=False)
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("api:app", host="0.0.0.0", port=port, reload=False)
 
