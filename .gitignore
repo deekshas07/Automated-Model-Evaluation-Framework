@@ -74,3 +74,4 @@ dist/
 *.bak
 *.swp
 catboost_info/frontend/node_modules/
+frontend/node_modules/
