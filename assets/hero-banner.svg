@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" height="100%">
+  <defs>
+    <!-- Deep Futuristic Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040711" />
+      <stop offset="45%" stop-color="#0B132B" />
+      <stop offset="80%" stop-color="#15133C" />
+      <stop offset="100%" stop-color="#070A17" />
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.5" />
+      <stop offset="70%" stop-color="#A855F7" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.7" />
+    </linearGradient>
+
+    <!-- Aurora Wave Gradients -->
+    <linearGradient id="auroraCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0" />
+      <stop offset="30%" stop-color="#3B82F6" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="auroraViolet" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Ambient Radial Glows -->
+    <radialGradient id="meshLeft" cx="15%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#040711" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="meshRight" cx="85%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#040711" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+
+    <!-- Pill Fill Gradient -->
+    <linearGradient id="pillFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect x="4" y="4" width="1192" height="382" rx="22" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#bannerClip)">
+    <rect x="4" y="4" width="1192" height="382" rx="22" fill="url(#bgGrad)" />
+    <rect x="4" y="4" width="1192" height="382" fill="url(#meshLeft)" />
+    <rect x="4" y="4" width="1192" height="382" fill="url(#meshRight)" />
+
+    <!-- Subtle Futuristic Neural / Circuit Grid -->
+    <g opacity="0.14" stroke="#475569" stroke-width="1">
+      <line x1="0" y1="65" x2="1200" y2="65" stroke-dasharray="4 10" />
+      <line x1="0" y1="130" x2="1200" y2="130" stroke-dasharray="4 10" />
+      <line x1="0" y1="195" x2="1200" y2="195" stroke-dasharray="4 10" />
+      <line x1="0" y1="260" x2="1200" y2="260" stroke-dasharray="4 10" />
+      <line x1="150" y1="0" x2="150" y2="285" stroke-dasharray="4 10" />
+      <line x1="375" y1="0" x2="375" y2="285" stroke-dasharray="4 10" />
+      <line x1="600" y1="0" x2="600" y2="285" stroke-dasharray="4 10" />
+      <line x1="825" y1="0" x2="825" y2="285" stroke-dasharray="4 10" />
+      <line x1="1050" y1="0" x2="1050" y2="285" stroke-dasharray="4 10" />
+    </g>
+
+    <!-- Animated Circuit Trace Lines -->
+    <path d="M 0 95 L 180 95 L 210 65 L 360 65" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="32;0" dur="2.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 1200 105 L 1010 105 L 980 70 L 840 70" fill="none" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="0;32" dur="2.4s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Animated Morphing Aurora Waves -->
+    <path d="M-100,190 C240,70 460,275 760,145 C960,55 1110,195 1300,115 L1300,390 L-100,390 Z" fill="url(#auroraCyan)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M-100,190 C240,70 460,275 760,145 C960,55 1110,195 1300,115 L1300,390 L-100,390 Z;
+                M-100,140 C210,245 510,85 810,205 C1010,255 1125,95 1300,165 L1300,390 L-100,390 Z;
+                M-100,190 C240,70 460,275 760,145 C960,55 1110,195 1300,115 L1300,390 L-100,390 Z" />
+    </path>
+    <path d="M-100,245 C210,310 560,110 860,235 C1050,305 1150,155 1300,215 L1300,390 L-100,390 Z" fill="url(#auroraViolet)">
+      <animate attributeName="d" dur="13s" repeatCount="indefinite"
+        values="M-100,245 C210,310 560,110 860,235 C1050,305 1150,155 1300,215 L1300,390 L-100,390 Z;
+                M-100,210 C310,125 510,295 830,160 C1025,105 1140,255 1300,180 L1300,390 L-100,390 Z;
+                M-100,245 C210,310 560,110 860,235 C1050,305 1150,155 1300,215 L1300,390 L-100,390 Z" />
+    </path>
+
+    <!-- Floating Ambient Neural Nodes -->
+    <circle cx="95" cy="60" r="3.5" fill="#38BDF8" opacity="0.8">
+      <animate attributeName="cy" values="60;44;60" dur="3.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1105" cy="68" r="4" fill="#C084FC" opacity="0.8">
+      <animate attributeName="cy" values="68;86;68" dur="4.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="4.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="245" cy="148" r="3" fill="#34D399" opacity="0.75">
+      <animate attributeName="cy" values="148;132;148" dur="4.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="965" cy="145" r="3" fill="#FBBF24" opacity="0.75">
+      <animate attributeName="cy" values="145;162;145" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Levitating Header Block -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="4.6s" repeatCount="indefinite" />
+
+      <!-- Live Pulsing Status Pill -->
+      <rect x="442" y="28" width="316" height="32" rx="16" fill="#090F20" stroke="#334155" stroke-width="1.5" />
+      <circle cx="468" cy="44" r="6" fill="#22C55E" opacity="0.35">
+        <animate attributeName="r" values="4;8;4" dur="1.8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;0.15;0.7" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="468" cy="44" r="4" fill="#4ADE80" />
+      <text x="612" y="49" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#E2E8F0" text-anchor="middle" letter-spacing="2">HYBRID AUTOML ENGINE • v2.0 LIVE</text>
+
+      <!-- Main Flagship Title -->
+      <text x="600" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="url(#titleGrad)" text-anchor="middle" letter-spacing="-0.4">VisioAI — Automated Model Evaluation Framework</text>
+
+      <!-- Subtitle -->
+      <text x="600" y="144" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#94A3B8" text-anchor="middle" letter-spacing="0.3">100+ Preprocessing Rules  •  16 ML Models vs. 183 Symbolic Rules  •  RandomizedSearchCV &amp; SHAP</text>
+    </g>
+
+    <!-- Row of 6 Floating Feature Pills -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,3; 0,-3; 0,3" dur="4.2s" repeatCount="indefinite" />
+
+      <!-- Pill 1 -->
+      <rect x="28" y="182" width="188" height="38" rx="19" fill="url(#pillFill)" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.6" />
+      <text x="122" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="middle">🧹 100+ Sanitization Rules</text>
+
+      <!-- Pill 2 -->
+      <rect x="226" y="182" width="164" height="38" rx="19" fill="url(#pillFill)" stroke="#60A5FA" stroke-width="1.2" stroke-opacity="0.6" />
+      <text x="308" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="middle">📊 16 ML Benchmarks</text>
+
+      <!-- Pill 3 -->
+      <rect x="400" y="182" width="170" height="38" rx="19" fill="url(#pillFill)" stroke="#A855F7" stroke-width="1.2" stroke-opacity="0.6" />
+      <text x="485" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="middle">🧠 183 Symbolic Rules</text>
+
+      <!-- Pill 4 -->
+      <rect x="580" y="182" width="190" height="38" rx="19" fill="url(#pillFill)" stroke="#34D399" stroke-width="1.2" stroke-opacity="0.6" />
+      <text x="675" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="middle">⚖️ Dual-Track Comparator</text>
+
+      <!-- Pill 5 -->
+      <rect x="780" y="182" width="212" height="38" rx="19" fill="url(#pillFill)" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.6" />
+      <text x="886" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="middle">🎯 RandomizedSearchCV (5-Fold)</text>
+
+      <!-- Pill 6 -->
+      <rect x="1002" y="182" width="170" height="38" rx="19" fill="url(#pillFill)" stroke="#EC4899" stroke-width="1.2" stroke-opacity="0.6" />
+      <text x="1087" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="middle">🔍 SHAP Explainability</text>
+    </g>
+
+    <!-- Bottom 4-Column Telemetry Strip -->
+    <rect x="4" y="266" width="1192" height="120" fill="#060A17" fill-opacity="0.72" />
+    <line x1="4" y1="266" x2="1196" y2="266" stroke="#334155" stroke-width="1.5" />
+
+    <!-- Animated Glowing Scanner Line on Divider -->
+    <rect x="0" y="265" width="160" height="2.5" rx="1" fill="#38BDF8" filter="url(#neonGlow)">
+      <animate attributeName="x" values="-160;1200" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Vertical Column Dividers -->
+    <line x1="302" y1="284" x2="302" y2="366" stroke="#1E293B" stroke-width="1.5" />
+    <line x1="600" y1="284" x2="600" y2="366" stroke="#1E293B" stroke-width="1.5" />
+    <line x1="898" y1="284" x2="898" y2="366" stroke="#1E293B" stroke-width="1.5" />
+
+    <!-- Col 1 -->
+    <text x="153" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="middle" letter-spacing="1.6">PREPROCESSING ENGINE</text>
+    <text x="153" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#34D399" text-anchor="middle" letter-spacing="0.5">✓ 100+ AUTOMATED RULES</text>
+    <text x="153" y="364" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8" text-anchor="middle">4-Layer Symbolic + Neural Cascade</text>
+
+    <!-- Col 2 -->
+    <text x="451" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="middle" letter-spacing="1.6">EMPIRICAL TRACK</text>
+    <text x="451" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#38BDF8" text-anchor="middle" letter-spacing="0.5">⚡ 16 ML ALGORITHMS</text>
+    <text x="451" y="364" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8" text-anchor="middle">80/20 Stratified Split → Model A</text>
+
+    <!-- Col 3 -->
+    <text x="749" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="middle" letter-spacing="1.6">SYMBOLIC TRACK</text>
+    <text x="749" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#C084FC" text-anchor="middle" letter-spacing="0.5">🧠 100 CLS / 83 REG RULES</text>
+    <text x="749" y="364" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8" text-anchor="middle">183 Domain Meta-Rules → Model B</text>
+
+    <!-- Col 4 -->
+    <text x="1047" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="middle" letter-spacing="1.6">TUNING &amp; XAI</text>
+    <text x="1047" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#FBBF24" text-anchor="middle" letter-spacing="0.5">RANDOMIZED CV + SHAP</text>
+    <text x="1047" y="364" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8" text-anchor="middle">5-Fold StratifiedKFold &amp; 300-DPI XAI</text>
+  </g>
+
+  <!-- Crisp Outer Gradient Border -->
+  <rect x="4" y="4" width="1192" height="382" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="2" />
+</svg>
